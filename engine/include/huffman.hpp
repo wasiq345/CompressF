@@ -5,7 +5,6 @@
 #include <vector>
 using namespace std;
 
-// A Huffman tree node
 struct Node {
     char ch;
     int freq;
@@ -37,7 +36,6 @@ class Huffman {
     string encodeHuffman(string_view text);
 };
 
-// Comparison object to be used to order the heap
 struct compare {
     bool operator()(Node* l, Node* r)
     {
